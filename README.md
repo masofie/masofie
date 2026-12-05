@@ -62,16 +62,6 @@ Soy **Técnico Superior en ASIR** apasionado por la infraestructura y la optimiz
 
 ---
 
-### 📊 Github Stats & Activity
-
-
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=masofie&theme=tokyonight&hide_border=false" alt="streak stats" />
-</p>
-
----
-
 ### 🎓 Formación
 
 - 🎓 **ASIR:** Administración de Sistemas Informáticos en Red.
